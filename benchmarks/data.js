@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1775729290744,
+  "lastUpdate": 1778146200562,
   "repoUrl": "https://github.com/JeroenGar/jagua-rs",
   "entries": {
     "Performance Tracker": [
@@ -5091,6 +5091,84 @@ window.BENCHMARK_DATA = {
             "name": "cde_detect_1k/5",
             "value": 219489,
             "range": "± 3173",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "jeroen.gardeyn@hotmail.com",
+            "name": "Jeroen Gardeyn",
+            "username": "JeroenGar"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2e8c210d016956adc2ef9a89295350a177060cee",
+          "message": "add self-intersecting polygon validation and corresponding test (#79)\n\n* add self-intersecting polygon validation and corresponding test\n\n* clippy fix\n\n* test fix",
+          "timestamp": "2026-05-07T11:26:15+02:00",
+          "tree_id": "60083b82cde9b47a6e5a694b0d1848b931216481",
+          "url": "https://github.com/JeroenGar/jagua-rs/commit/2e8c210d016956adc2ef9a89295350a177060cee"
+        },
+        "date": 1778146183791,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "cde_collect_1k/3",
+            "value": 2307093,
+            "range": "± 109965",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_collect_1k/4",
+            "value": 2662076,
+            "range": "± 147771",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_collect_1k/5",
+            "value": 2659634,
+            "range": "± 144002",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k/3",
+            "value": 2185382,
+            "range": "± 23343",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k/4",
+            "value": 3882777,
+            "range": "± 86163",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_update_1k/5",
+            "value": 7676839,
+            "range": "± 117850",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k/3",
+            "value": 243980,
+            "range": "± 6493",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k/4",
+            "value": 220334,
+            "range": "± 6751",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "cde_detect_1k/5",
+            "value": 217136,
+            "range": "± 2930",
             "unit": "ns/iter"
           }
         ]
